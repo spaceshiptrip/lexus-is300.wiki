@@ -5,11 +5,12 @@ Things I gotta do during December:
    - Just the lowers for now then work on control arm and uppers
    - Then work on the rears
 2. Timing belt
-   - Look into also changing the drive belts?
-3. Water pump
-4. Tensioner
-5. Valve cover gaskets
-6. Spark plugs
-7. Spark plug wires
+3. Drive belt
+4. Water pump
+5. Tensioner
+6. Thermostat
+7. Valve cover gaskets
+8. Spark plugs
+9. Spark plug wires
 
 Check oil pan gasket if it still leaks oil.
