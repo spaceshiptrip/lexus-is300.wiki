@@ -31,3 +31,6 @@ h3. Materials Needed
 * Torque wrench
 * Flat head screw driver
 * Pliers
+
+
+Tip: Keep track of which bolts went where with a piece of cardboard. Stick the bolt through the cardboard and write down a description (Ex. Cam bolt 22mm).
