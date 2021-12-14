@@ -39,6 +39,8 @@ Absolute Tip: When putting the knuckle back on, make sure the wheels are paralle
 
 The torque spec I used:
 
+| Connection | ft/lb |
+|-- |-- |
 | Ball Joint to Knuckle | 83 ft/lb |
 | Lower Ball Joint | 90 ft/lb |
 | Tie Rod to Ball Joint | 48 ft/lb |
