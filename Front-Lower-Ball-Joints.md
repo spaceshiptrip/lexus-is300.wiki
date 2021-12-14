@@ -34,3 +34,12 @@ h3. Materials Needed
 
 
 Tip: Keep track of which bolts went where with a piece of cardboard. Stick the bolt through the cardboard and write down a description (Ex. Cam bolt 22mm).
+
+Absolute Tip: When putting the knuckle back on, make sure the wheels are parallel with the car, that is the only way the bolts will line back up.
+
+The torque spec I used:
+
+Ball Joint to Knuckle: 83 ft/lb
+Lower Ball Joint: 90 ft/lb
+Tie Rod to Ball Joint: 48 ft/lb
+Wheel Lug Nuts: 80 ft/lb
