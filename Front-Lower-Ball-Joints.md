@@ -35,7 +35,9 @@ h3. Materials Needed
 
 Tip: Keep track of which bolts went where with a piece of cardboard. Stick the bolt through the cardboard and write down a description (Ex. Cam bolt 22mm).
 
-Absolute Tip: When putting the knuckle back on, make sure the wheels are parallel with the car, that is the only way the bolts will line back up.
+Absolute Tip: When putting the knuckle back on, make sure the wheels are parallel with the car, that is the only way the bolts will line back up.  You also may have to keep turning the wheel left and right (steering wheel that is) until the bolt catches on a thread, then do micro movements until it aligns so you can hand tight the bolt.  IF YOU CAN'T HAND TIGHT DO NOT FORCE BOLT IN!!!  You'll strip the thread and will have to replace your knuckle.
+
+
 
 The torque spec I used:
 
