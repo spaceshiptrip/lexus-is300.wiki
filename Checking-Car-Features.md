@@ -1,5 +1,5 @@
-Q: Does my 2005 IS300 have LSD?
-A: Check it
+Q: Does my 2005 IS300 have LSD? <br>
+A: Check code on door jamb
 > How to tell if my IS300 has LSD? <br>
 Look at the sticker on your driver door sill/jamb, look for the area that reads "A/TM" <br>
 You'll see numbers such as B02A, B02B, B02C <br>
